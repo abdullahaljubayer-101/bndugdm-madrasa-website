@@ -1,0 +1,12 @@
+# Secrets
+.env
+
+# Logs
+error_log
+*.log
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

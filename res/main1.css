@@ -1,0 +1,161 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: white;
+}
+/* secondary navbar */
+.secondary_navbar,
+.secondary_nav_link {
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+  color: black;
+}
+
+/* primary navbar */
+.primary_navbar {
+  background-color: #158141;
+  padding: 10px;
+}
+.primary_nav_item {
+  color: white;
+  padding: 2px 5px 2px 5px;
+}
+.primary_nav_link {
+  padding: 0;
+  margin: 0;
+  color: white;
+  font-size: 18px;
+}
+.primary_nav_link:hover {
+  border-bottom: 2px solid white;
+  color: white;
+}
+.primary_nav_active {
+  border-bottom: 2px solid white;
+}
+.dropdown_container {
+  background-color: #0f1a50;
+  width: 200px;
+}
+
+/* primary gallery */
+.img_container {
+  height: 16rem;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.img_item {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* otices and events */
+.notices_events_container {
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+.notices_events_title {
+  margin-bottom: 0;
+  background: #054bb4;
+  color: white;
+  font-size: 18px;
+  font-weight: normal;
+  padding: 4px 0 4px 0;
+}
+.notices_events_item_container {
+  max-height: 16rem;
+  border-radius: 0;
+  border: 1px solid gray;
+  border-top: 0;
+}
+.notices_events_date {
+  margin: 0;
+  font-size: 13px;
+}
+.notices_events_header {
+  margin: 0;
+  padding: 2px 0px 6px 0px;
+  font-size: 14px;
+  font-weight: bold;
+  color: black;
+}
+.notices_events_body {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* footer */
+.footer_title {
+  font-size: 18px;
+  font-weight: bolder;
+  color: black;
+}
+
+/* card */
+.card_container {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border-radius: 0;
+}
+.card_item_container {
+  height: 16rem;
+  border-radius: 0;
+  border: 1px solid gray;
+  border-top: 0;
+}
+.card_img_container {
+  padding: 6px 0px 6px 6px;
+  margin: 0;
+  height: 16rem;
+}
+.card_img_item {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.card_text_container {
+  padding: 6px 8px 0px 0px;
+  height: 16rem;
+}
+.card_title {
+  font-size: 16px;
+  font-weight: normal;
+  color: black;
+}
+@media only screen and (max-width: 600px) {
+  .card_item_container {
+    height: 32rem;
+  }
+  .card_img_container {
+    padding: 6px 6px 6px 6px;
+  }
+  .card_text_container {
+    padding: 6px 8px 0px 6px;
+  }
+}
+
+/* box link */
+.box_continer {
+  padding: 0;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding-left: 8px;
+  padding-right: 8px;
+}
+.item_comtainer {
+  border: 2px solid black;
+  border-top: 0;
+  margin-left: 0px;
+  margin-right: 0px;
+  height: 16rem;
+}
+.box_link {
+  padding: 0;
+  margin: 0;
+  padding-top: 4px;
+  color: black;
+}
+.text-underline:hover {
+  border-bottom: 1px solid black;
+}
