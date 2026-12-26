@@ -1,92 +1,70 @@
-# 🕌 Madrasa Website & Admin Panel (BNDUGDM)
+# 🌱 BNDUGDM Madrasa Website
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![Language](https://img.shields.io/badge/UI-বাংলা-006A4E?style=flat-square)
+A website for Bhairab Nagar Darul Ulum Girls’ Dakhil Madrasha (ভৈরব নগর দারুল উলুম বালিকা দাখিল মাদ্রাসা), a girls’ madrasa in Bhairabnagar, Shyamnagar, Satkhira. It has everything a madrasa needs to tell people: notices, events, teachers, class routines, results and admission.
 
-A complete website with an admin panel for **ভৈরব নগর দারুল উলুম বালিকা দাখিল মাদ্রাসা**, built with **PHP, MySQL and Bootstrap**. The whole interface is in **Bangla**. 🇧🇩
+**🔗 Live demo: https://abdullahaljubayer-101.github.io/bndugdm-madrasa-website/**
 
-> 🔁 This is the same system I built for another madrasa, [kamfm-madrasa-website](https://github.com/abdullahaljubayer-101/kamfm-madrasa-website), set up for this institution with its own branding and class list.
+![Home page](screenshots/home.png)
 
-The public site gives students, parents and visitors everything about the institution in one place: notices, events, results, routines, teachers and admission info. Staff can update all of it from the admin panel without touching any code.
+> I first built this site for a client in PHP and rebuilt it in Next.js. The client is not using it right now, so the names, messages, phone numbers and notices are made up. The facts about the madrasa (founding year, student numbers, results) come from public education websites.
 
----
+## ✨ What you can do
 
-## ✨ Features
+- 📌 **Read notices and events**, and download the attached files
+- 📝 **Apply for admission** online, or download the form
+- 📚 **Get the routine and result** of a class
+- 🏞️ **A drawn river village** on the home page, made with plain SVG
+- 🗺️ **Land map** where the field, pond, garden, playground and building are as big as their share of the 133 decimals
+- 🛠️ **Try the admin panel** with one click, no password: add a notice, change a teacher, upload a photo
+- 📱 Works on phones, and the whole site is in Bangla
 
-### 🌐 Public website
-- 🏠 Home page with notices, events and quick links
-- 📢 **Notice board** and **events**, each with a details page
-- 📊 **Results** and **class routines**
-- 👩‍🏫 **Teachers**, **managing committee** and **officers & staff**
-- 🎓 **Student count** per class, from Class 1 to Class 10, plus a total
-- 📝 **Admission information**
-- 🖼️ **Gallery**
-- ℹ️ About the madrasa, other information and a contact page
+The demo has no database. Whatever you change stays in your own browser, and one button brings the sample data back.
 
-### 🔐 Admin panel (`admin/`)
-- Login with phone number and password (checked against the database)
-- Session-protected dashboard
-- Manage **basic information**, **notices**, **student data**, **administration** (teachers, management, officers), **routines**, **results**, **admissions** and the **gallery**
+| Land map | Admin panel | Phone |
+| --- | --- | --- |
+| ![Land map](screenshots/more.png) | ![Admin panel](screenshots/admin.png) | <img src="screenshots/phone.png" alt="Phone view" width="220"> |
 
-## 🛠️ Tech stack
+## 🚀 Run it on your computer
 
-| Area | Tools |
-| ---- | ----- |
-| Backend | PHP (no framework), MySQL via `mysqli` |
-| Frontend | HTML, CSS, Bootstrap 5.3 |
-| Email | PHPMailer (Gmail SMTP) |
-| Config | `.env` file, loaded by a tiny `env.php` helper (no Composer needed) |
+You need [Node.js](https://nodejs.org) 22 or newer.
 
-## 🚀 Getting started
-
-1. Clone the repo into your web server's root (XAMPP, MAMP or shared hosting):
-
-   ```bash
-   git clone https://github.com/abdullahaljubayer-101/bndugdm-madrasa-website.git
-   ```
-
-2. Create your `.env` from the example and fill in your own values:
-
-   ```bash
-   cp .env.example .env
-   ```
-
-   ```env
-   DB_HOST=localhost
-   DB_USERNAME=your_db_user
-   DB_PASSWORD=your_db_password
-   DB_DATABASE=your_db_name
-
-   MAIL_USERNAME=you@gmail.com
-   MAIL_PASSWORD=your_gmail_app_password
-   MAIL_TO=recipient@example.com
-   ```
-
-3. Create the MySQL database and tables the pages expect. *(The SQL schema isn't in the repo yet.)*
-
-4. Open `index.php` in your browser for the public site, or `admin/index.php` for the admin panel.
-
-> 🔒 `.env` is git-ignored, and the included `.htaccess` blocks web access to `.env` and `error_log` on Apache servers.
-
-> 🌍 The admin pages currently redirect to the production domain (`admin.bndugdm.edu.bd`). Change those URLs if you run it locally.
-
-## 📁 Project structure
-
-```text
-bndugdm-madrasa-website/
-├── index.php              # Home page
-├── notice.php, event.php, result.php, routine.php, gallery.php, ...
-├── DB.php                 # MySQL connection (reads credentials from .env)
-├── env.php                # Minimal .env loader
-├── t_mail.php             # Test email sender (PHPMailer)
-├── admin/                 # Admin panel
-├── res/                   # CSS, logo and icons
-├── PHPMailer/             # Bundled PHPMailer library
-├── .env.example
-└── .htaccess
+```bash
+npm install
+npm run dev
 ```
+
+Then open http://localhost:3000
+
+## 📁 Where things are
+
+| Place | What is there |
+| --- | --- |
+| `src/app/` | One folder for each page |
+| `src/components/` | The side menu, notice board, village drawing, land map and other parts of the pages |
+| `src/components/admin/` | The admin panel |
+| `src/content/` | Sample data, real facts, roles and the menu |
+| `src/lib/data/` | Loading and saving. This is the only part that knows where the data lives |
+| `supabase/schema.sql` | Database tables for later |
+
+## 🔌 Adding a real database later
+
+Pages only use the seven functions in `src/lib/data/repository.ts`, so the pages don't have to change:
+
+1. Create a [Supabase](https://supabase.com) project and run `supabase/schema.sql` in its SQL editor. Only admins can change things, and only admins can read admission applications.
+2. Create a public storage bucket for photos and files.
+3. Write `src/lib/data/supabase-repository.ts` with the same seven functions, and change the one line in `src/lib/data/index.ts`.
+4. Put a Supabase sign-in in front of `src/components/admin/admin-panel.tsx`, and add the admin's user id to the `admins` table.
+5. Remove `output: "export"` from `next.config.ts` and host it on Vercel.
+
+## 🧰 Built with
+
+Next.js, React, TypeScript and plain CSS. GitHub Actions publishes it to GitHub Pages on every push.
+
+I built a second madrasa website with a completely different look: [KAMFM Madrasa Website](https://github.com/abdullahaljubayer-101/kamfm-madrasa-website).
+
+## 📄 License
+
+The code is under the [MIT License](LICENSE). The photos belong to their owners, and their names and licenses are at the bottom of the website. The madrasa building pictures are drawn, they do not show the real building.
 
 ---
 

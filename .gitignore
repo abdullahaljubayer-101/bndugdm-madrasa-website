@@ -1,12 +1,18 @@
+# Dependencies and builds
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
 # Secrets
 .env
-
-# Logs
-error_log
-*.log
+.env.local
 
 # OS / editor files
 .DS_Store
 Thumbs.db
+*.log
+error_log
 .idea/
 .vscode/
